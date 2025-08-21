@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-label="Nextride Logistics logo">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a69f5"/>
+      <stop offset="1" stop-color="#42b0ff"/>
+    </linearGradient>
+    <linearGradient id="o" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9a3c"/>
+      <stop offset="1" stop-color="#ff7a00"/>
+    </linearGradient>
+  </defs>
+  <!-- Icon -->
+  <g transform="translate(0,0) scale(0.45)">
+    <rect x="16" y="16" width="224" height="224" rx="40" fill="#0b1324"/>
+    <path d="M64 208V56c0-8.8 7.2-16 16-16c6 0 11.6 3.4 14.2 8.8L168 176V56c0-8.8 7.2-16 16-16c8.8 0 16 7.2 16 16v152c0 8.8-7.2 16-16 16c-6 0-11.6-3.4-14.2-8.8L96 80v128c0 8.8-7.2 16-16 16c-8.8 0-16-7.2-16-16z" fill="url(#b)"/>
+    <g stroke="#ffffff" stroke-width="8" stroke-linecap="round">
+      <line x1="96" y1="64" x2="96" y2="88"/>
+      <line x1="96" y1="112" x2="96" y2="136"/>
+      <line x1="96" y1="160" x2="96" y2="184"/>
+      <line x1="176" y1="64" x2="176" y2="88"/>
+      <line x1="176" y1="112" x2="176" y2="136"/>
+      <line x1="176" y1="160" x2="176" y2="184"/>
+    </g>
+    <path d="M112 136h56" stroke="url(#o)" stroke-width="12" stroke-linecap="round"/>
+    <path d="M168 120l24 16-24 16" fill="none" stroke="url(#o)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Wordmark -->
+  <g transform="translate(130,25)">
+    <text x="0" y="35" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="42" font-weight="800" fill="#0b1324">Nextride</text>
+    <text x="0" y="70" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#0a69f5">LOGISTICS</text>
+    <!-- motion underline -->
+    <path d="M0 80h200" stroke="url(#o)" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
