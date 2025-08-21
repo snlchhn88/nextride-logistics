@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0a69f5"/>
+      <stop offset="1" stop-color="#42b0ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="6" width="46" height="28" rx="6" fill="url(#g)"/>
+  <rect x="48" y="12" width="24" height="18" rx="4" fill="#12223b"/>
+  <circle cx="22" cy="34" r="5" fill="#12223b"/>
+  <circle cx="56" cy="34" r="5" fill="#12223b"/>
+  <text x="80" y="26" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="16" fill="#0b1324">Nextride</text>
+  <text x="80" y="38" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="10" fill="#0a69f5">Logistics</text>
+</svg>
